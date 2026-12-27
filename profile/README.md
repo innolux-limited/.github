@@ -12,7 +12,7 @@ UK Companies House No. **10112783** (Incorporated 2016) · ISO 9001 Manufacturin
 | Portal | Focus & B2B Scope |
 |---|---|
 | **[innolux.uk](https://innolux.uk/)** | UK Corporate Entity Home, Governance & Compliance Verification |
-| **[vadolux.com](https://vadolux.com/)** | Engineering Consultants · Free 24–48h DIALux 3D Simulations · [Interactive EN 81-20 3D Lux & BOM Calculator](https://vadolux.com/calculator/) · 110V Marine & 1-Shaft Trial Kits |
+| **[vadolux.com](https://vadolux.com/)** | Engineering Consultants · Free 24–48h DIALux 3D Simulations · **[Open .IES / .LDT Hoistway Photometric Simulator](https://vadolux.com/simulator/)** ([simulation.vadolux.com](https://simulation.vadolux.com)) · [Interactive EN 81-20 3D Lux & BOM Calculator](https://vadolux.com/calculator/) · 110V Marine & 1-Shaft Trial Kits |
 | **[elevatorshaftlighting.com](https://elevatorshaftlighting.com/)** | Factory-Direct FlexiLED 230V / 110–120V AC Hoistway Lighting for OEMs & Bulk Tenders |
 | **[innoluxelevator.com](https://innoluxelevator.com/)** | Curated 23-SKU Multi-Brand Elevator Spare Parts & Mixed FCL Consolidation |
 | **[innosolux.com](https://innosolux.com/)** | Modular Pole-Less SKD Solar Street Lighting (CoreKit 3–5× 40HQ Density, TerraBox, Optixa, Helia, PlugLink) |
@@ -22,7 +22,8 @@ UK Companies House No. **10112783** (Incorporated 2016) · ISO 9001 Manufacturin
 
 ## Open Engineering Resources
 
-- **[en81-20-hoistway-lighting-spec](https://github.com/innolux-limited/en81-20-hoistway-lighting-spec)** — Open reference tables & photometric pre-check notes for EN 81-20 / ASME A17.1 elevator hoistway illumination, maintained by Leon Wan (Lead Lighting & Industrial Engineer).
+- **[Open .IES / .LDT Hoistway Photometric Simulator](https://vadolux.com/simulator/)** (`https://simulation.vadolux.com`) — Browser-local EN 81-20 / ASME A17.1 photometric solver calibrated against DIALux evo (3.7% mean error across 122 m high-rise benchmarks), alongside the [Interactive EN 81-20 3D Lux & BOM Calculator](https://vadolux.com/calculator/).
+- **[en81-20-hoistway-lighting-spec](https://github.com/innolux-limited/en81-20-hoistway-lighting-spec)** — Open reference tables, calibrated `.ies` samples & DIALux benchmark solver for EN 81-20 / ASME A17.1 elevator hoistway illumination, maintained by Leon Wan (Lead Lighting & Industrial Engineer).
 - **Web Hub**: [https://innolux-limited.github.io/](https://innolux-limited.github.io/)
 
 ## Verified Group Scale
